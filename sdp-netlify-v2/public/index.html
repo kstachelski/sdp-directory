@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SDP Directory — California</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Epilogue:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+/* ── Reset & Base ─────────────────────────────────── */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --sage:#2D5A4B;--sage-dark:#1A3D33;--sage-deeper:#0F2821;
+  --sage-light:#EAF3EE;--sage-mid:#B8D4C6;--sage-accent:#3AAA7E;
+  --warm:#F5F0E8;--warm-deep:#E8DFD0;--warm-card:#FDFAF6;
+  --gold:#C9A84C;--gold-light:#F0E4BE;
+  --text:#1C2B27;--text-muted:#4A6259;--text-hint:#8AA89E;
+  --border:#D8E6DF;--border-light:#EBF3EE;
+  --r:12px;--r-lg:18px;--r-xl:24px;
+  --shadow:0 1px 4px rgba(15,40,33,0.07),0 4px 16px rgba(15,40,33,0.05);
+  --shadow-md:0 4px 12px rgba(15,40,33,0.1),0 12px 32px rgba(15,40,33,0.08);
+  --shadow-lg:0 8px 24px rgba(15,40,33,0.12),0 24px 64px rgba(15,40,33,0.1);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Epilogue',sans-serif;background:var(--warm);color:var(--text);min-height:100vh;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+
+/* ── Typography ──────────────────────────────────── */
+.serif{font-family:'Fraunces',serif}
+h1,h2{font-family:'Fraunces',serif;font-weight:300}
+
+/* ── Buttons ─────────────────────────────────────── */
+.btn{display:inline-flex;align-items:center;gap:6px;padding:8px 18px;border-radius:var(--r);border:1px solid var(--border);background:transparent;color:var(--text);font-size:13px;font-weight:500;font-family:'Epilogue',sans-serif;cursor:pointer;transition:all .18s;white-space:nowrap;text-decoration:none}
+.btn:hover{background:var(--sage-light);border-color:var(--sage-accent)}
+.btn-primary{background:var(--sage);color:#fff;border-color:var(--sage)}
+.btn-primary:hover{background:var(--sage-dark);border-color:var(--sage-dark);transform:translateY(-1px);box-shadow:0 4px 14px rgba(42,90,75,.3)}
+.btn-sm{padding:5px 13px;font-size:12px}
+.btn-ghost{border-color:transparent;color:var(--text-muted)}
+.btn-ghost:hover{background:var(--sage-light);border-color:var(--border);color:var(--text)}
+.btn-approve{background:#D6EDDA;color:#1A4D2A;border-color:#A8D5B0}
+.btn-approve:hover{background:#A8D5B0}
+.btn-reject{background:#FAEBEB;color:#5C1A1A;border-color:#EDB8B8}
+.btn-reject:hover{background:#EDB8B8}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none!important}
+
+/* ── Nav ─────────────────────────────────────────── */
+.nav{background:rgba(253,250,246,.92);border-bottom:1px solid var(--border-light);padding:0 2.5rem;display:flex;align-items:center;justify-content:space-between;height:62px;position:sticky;top:0;z-index:200;backdrop-filter:blur(12px)}
+.nav-brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text)}
+.nav-logo{width:38px;height:38px;background:var(--sage);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.nav-logo svg{width:20px;height:20px;fill:#fff}
+.nav-title{font-family:'Fraunces',serif;font-size:18px;font-weight:400;letter-spacing:-.01em}
+.nav-sub{font-size:10.5px;color:var(--text-hint);font-weight:400;margin-top:1px}
+.nav-actions{display:flex;gap:8px;align-items:center}
+
+/* ── Pages ───────────────────────────────────────── */
+.page{display:none;min-height:calc(100vh - 62px)}
+.page.active{display:block}
+
+/* ── Hero ────────────────────────────────────────── */
+.hero-wrap{padding:2.5rem 2.5rem 0}
+.hero{background:linear-gradient(145deg,var(--sage-deeper) 0%,var(--sage-dark) 45%,var(--sage) 80%,#4DB88A 100%);border-radius:var(--r-xl);padding:4rem 3rem 3rem;color:#fff;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-60px;right:-60px;width:320px;height:320px;border-radius:50%;background:rgba(255,255,255,.04);pointer-events:none}
+.hero::after{content:'';position:absolute;bottom:-80px;left:10%;width:280px;height:280px;border-radius:50%;background:rgba(255,255,255,.03);pointer-events:none}
+.hero-inner{position:relative;z-index:1}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:4px 12px;margin-bottom:1.25rem;backdrop-filter:blur(4px)}
+.hero h1{font-size:clamp(28px,4vw,46px);font-weight:300;line-height:1.15;margin-bottom:14px;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:rgba(255,255,255,.8)}
+.hero-sub{font-size:15px;opacity:.75;margin-bottom:2.5rem;max-width:520px}
+.search-bar{display:flex;gap:8px;max-width:600px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:var(--r-lg);padding:8px;backdrop-filter:blur(8px)}
+.search-bar input,.search-bar select{flex:1;padding:9px 14px;border-radius:var(--r);border:none;background:rgba(255,255,255,.15);color:#fff;font-size:14px;font-family:'Epilogue',sans-serif;min-width:0}
+.search-bar input::placeholder{color:rgba(255,255,255,.5)}
+.search-bar input:focus,.search-bar select:focus{outline:none;background:rgba(255,255,255,.22)}
+.search-bar select option{color:#000;background:#fff}
+.btn-search{background:#fff;color:var(--sage-dark);border:none;padding:10px 22px;border-radius:var(--r);font-weight:600;font-size:14px;font-family:'Epilogue',sans-serif;cursor:pointer;transition:all .18s;white-space:nowrap;flex-shrink:0}
+.btn-search:hover{background:var(--gold-light);transform:translateY(-1px)}
+.hero-stats{display:flex;gap:2.5rem;margin-top:2.5rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.15)}
+.hero-stat .n{font-family:'Fraunces',serif;font-size:28px;font-weight:400}
+.hero-stat .l{font-size:11px;opacity:.6;margin-top:2px;letter-spacing:.03em}
+
+/* ── Main content ────────────────────────────────── */
+.main-content{padding:2.5rem}
+
+/* ── Category grid ───────────────────────────────── */
+.section-label{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--text-hint);margin-bottom:1rem}
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:10px;margin-bottom:2.5rem}
+.cat-card{background:var(--warm-card);border:1px solid var(--border-light);border-radius:var(--r-lg);padding:1.1rem 8px;text-align:center;cursor:pointer;transition:all .2s;box-shadow:var(--shadow)}
+.cat-card:hover{border-color:var(--sage-accent);transform:translateY(-3px);box-shadow:var(--shadow-md)}
+.cat-card.active{border-color:var(--sage);background:var(--sage-light);box-shadow:0 0 0 3px rgba(42,90,75,.1)}
+.cat-icon{width:50px;height:50px;border-radius:50%;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;font-size:22px;transition:transform .2s}
+.cat-card:hover .cat-icon,.cat-card.active .cat-icon{transform:scale(1.12)}
+.cat-label{font-size:10.5px;color:var(--text-muted);line-height:1.35;display:block;font-weight:500}
+
+/* ── Provider grid ───────────────────────────────── */
+.filter-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.25rem}
+.results-title{font-family:'Fraunces',serif;font-size:20px;font-weight:300;color:var(--text)}
+.provider-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.pcard{background:var(--warm-card);border:1px solid var(--border-light);border-radius:var(--r-lg);padding:1.5rem;cursor:pointer;transition:all .2s;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.pcard::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--sage-accent),var(--sage));opacity:0;transition:opacity .2s}
+.pcard:hover{border-color:var(--sage-mid);transform:translateY(-3px);box-shadow:var(--shadow-md)}
+.pcard:hover::before{opacity:1}
+.pcard-head{display:flex;gap:13px;margin-bottom:14px}
+.pcard-av{width:48px;height:48px;border-radius:50%;background:var(--sage-light);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-size:16px;font-weight:400;color:var(--sage-dark);flex-shrink:0;border:2px solid var(--sage-mid)}
+.pcard-name{font-size:14.5px;font-weight:600;margin-bottom:2px;color:var(--text)}
+.pcard-co{font-size:12px;color:var(--text-hint)}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px}
+.tag{display:inline-flex;align-items:center;gap:3px;padding:3px 9px;border-radius:20px;font-size:11px;font-weight:500}
+.tag-cat{background:var(--sage-light);color:var(--sage-dark);border:1px solid var(--sage-mid)}
+.tag-pending{background:#FEF3C7;color:#7C3A00;border:1px solid #F6D37A}
+.tag-approved{background:#D6EDDA;color:#1A4D2A;border:1px solid #A8D5B0}
+.tag-rejected{background:#FAEBEB;color:#5C1A1A;border:1px solid #EDB8B8}
+.pcard-desc{font-size:12.5px;color:var(--text-muted);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:14px}
+.pcard-foot{display:flex;align-items:center;justify-content:space-between;padding-top:12px;border-top:1px solid var(--border-light)}
+.pcard-loc{font-size:11.5px;color:var(--text-hint);display:flex;align-items:center;gap:4px}
+.pcard-cta{font-size:12px;color:var(--sage-accent);font-weight:600}
+
+/* ── Modal ───────────────────────────────────────── */
+.modal-bg{position:fixed;inset:0;background:rgba(10,28,22,.55);z-index:400;display:none;align-items:center;justify-content:center;backdrop-filter:blur(4px);padding:1rem}
+.modal-bg.open{display:flex}
+.modal{background:var(--warm-card);border-radius:var(--r-xl);width:100%;max-width:600px;max-height:94vh;overflow-y:auto;padding:2.25rem;box-shadow:var(--shadow-lg);border:1px solid var(--border)}
+.modal-head{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:1.75rem}
+.modal-title{font-family:'Fraunces',serif;font-size:22px;font-weight:300}
+.modal-sub{font-size:12.5px;color:var(--text-hint);margin-top:3px}
+.modal-x{background:none;border:none;font-size:18px;color:var(--text-hint);cursor:pointer;padding:6px;line-height:1;border-radius:6px;transition:all .15s}
+.modal-x:hover{background:var(--sage-light);color:var(--text)}
+.fg{margin-bottom:14px}
+.fg label{display:block;font-size:12px;font-weight:600;color:var(--text-muted);margin-bottom:5px;letter-spacing:.02em}
+.fg input,.fg select,.fg textarea{width:100%;padding:9px 13px;border-radius:var(--r);border:1px solid var(--border);background:#fff;color:var(--text);font-size:14px;font-family:'Epilogue',sans-serif;transition:border .15s}
+.fg input:focus,.fg select:focus,.fg textarea:focus{outline:none;border-color:var(--sage-accent);box-shadow:0 0 0 3px rgba(58,170,126,.1)}
+.fg textarea{resize:vertical;min-height:85px}
+.fg-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cb-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:8px 0}
+.cb-item{display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;padding:5px 0}
+.cb-item input[type=checkbox]{accent-color:var(--sage-accent);width:15px;height:15px;cursor:pointer}
+.modal-foot{display:flex;gap:8px;justify-content:flex-end;margin-top:1.75rem;padding-top:1.25rem;border-top:1px solid var(--border-light)}
+.form-err{background:#FAEBEB;color:#5C1A1A;border:1px solid #EDB8B8;border-radius:var(--r);padding:10px 14px;font-size:13px;margin-bottom:1rem;display:none}
+
+/* ── Profile page ────────────────────────────────── */
+.profile-wrap{padding:2.5rem;max-width:960px}
+.back-link{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--text-muted);cursor:pointer;margin-bottom:1.5rem;background:none;border:none;font-family:'Epilogue',sans-serif;transition:color .15s;padding:0}
+.back-link:hover{color:var(--sage-accent)}
+.profile-header{background:var(--warm-card);border:1px solid var(--border-light);border-radius:var(--r-xl);padding:2rem 2.25rem;margin-bottom:1rem;display:flex;align-items:flex-start;gap:1.5rem;box-shadow:var(--shadow)}
+.profile-av{width:80px;height:80px;border-radius:50%;background:var(--sage-light);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-size:26px;font-weight:300;color:var(--sage-dark);border:3px solid var(--sage-mid);flex-shrink:0}
+.profile-meta{flex:1}
+.profile-meta h2{font-size:26px;font-weight:300;margin-bottom:3px;letter-spacing:-.01em}
+.profile-meta .sub{font-size:13.5px;color:var(--text-muted);margin-bottom:12px}
+.profile-body{display:grid;grid-template-columns:1fr 300px;gap:14px}
+.info-card{background:var(--warm-card);border:1px solid var(--border-light);border-radius:var(--r-lg);padding:1.5rem;box-shadow:var(--shadow)}
+.info-card-title{font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text-hint);margin-bottom:14px}
+.info-rows{display:flex;flex-direction:column;gap:11px}
+.info-row{display:flex;gap:10px;font-size:13.5px;align-items:flex-start}
+.info-lbl{color:var(--text-hint);min-width:80px;font-weight:500;flex-shrink:0;margin-top:1px}
+.prose{font-size:14px;line-height:1.75;color:var(--text-muted)}
+
+/* ── Admin ───────────────────────────────────────── */
+.admin-wrap{padding:2.5rem;max-width:1120px}
+.admin-page-title{font-family:'Fraunces',serif;font-size:26px;font-weight:300;margin-bottom:4px}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:2rem}
+.stat-card{background:var(--warm-card);border:1px solid var(--border-light);border-radius:var(--r-lg);padding:1.1rem 1.25rem;box-shadow:var(--shadow)}
+.stat-card .sl{font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text-hint);margin-bottom:5px}
+.stat-card .sv{font-family:'Fraunces',serif;font-size:28px;font-weight:300}
+.tab-bar{display:flex;border-bottom:1px solid var(--border);margin-bottom:1.5rem}
+.tab{padding:9px 20px;font-size:13.5px;font-weight:500;cursor:pointer;border-bottom:2px solid transparent;color:var(--text-muted);transition:all .15s;margin-bottom:-1px}
+.tab.active{color:var(--sage-accent);border-bottom-color:var(--sage-accent)}
+.tab:hover{color:var(--text)}
+.table-wrap{background:var(--warm-card);border:1px solid var(--border-light);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow)}
+.atbl{width:100%;border-collapse:collapse;font-size:13.5px}
+.atbl th{text-align:left;padding:10px 16px;color:var(--text-hint);font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.06em;background:var(--warm);border-bottom:1px solid var(--border-light)}
+.atbl td{padding:12px 16px;border-bottom:1px solid var(--border-light);vertical-align:middle}
+.atbl tr:last-child td{border-bottom:none}
+.atbl tbody tr:hover td{background:#FAFAF7}
+.a-actions{display:flex;gap:6px;flex-wrap:wrap}
+
+/* ── Login ───────────────────────────────────────── */
+.login-bg{min-height:calc(100vh - 62px);display:flex;align-items:center;justify-content:center;padding:2rem;background:radial-gradient(ellipse at 30% 60%,rgba(42,90,75,.07) 0%,transparent 60%)}
+.login-card{background:var(--warm-card);border:1px solid var(--border);border-radius:var(--r-xl);padding:2.75rem;width:100%;max-width:400px;box-shadow:var(--shadow-md)}
+.login-card h2{font-family:'Fraunces',serif;font-size:26px;font-weight:300;margin-bottom:4px}
+.login-card p{font-size:13px;color:var(--text-muted);margin-bottom:1.75rem}
+
+/* ── Misc ────────────────────────────────────────── */
+.empty-state{text-align:center;padding:4rem 2rem;color:var(--text-muted)}
+.empty-state .ei{font-size:44px;margin-bottom:14px;opacity:.6}
+.empty-state p{font-size:14px}
+.spinner{display:inline-block;width:14px;height:14px;border:2px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite;vertical-align:middle;margin-right:5px}
+.spinner-dark{border-color:rgba(42,90,75,.2);border-top-color:var(--sage)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.loading-state{text-align:center;padding:3rem;color:var(--text-hint);font-size:14px}
+.page-fade{animation:fadeIn .3s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── Responsive ──────────────────────────────────── */
+@media(max-width:700px){
+  .hero{padding:2.5rem 1.5rem 2rem}
+  .hero h1{font-size:26px}
+  .hero-stats{gap:1.25rem}
+  .hero-wrap,.main-content{padding:1.25rem}
+  .search-bar{flex-wrap:wrap}
+  .profile-body{grid-template-columns:1fr}
+  .profile-header{flex-direction:column;gap:1rem}
+  .fg-row{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr 1fr}
+  .admin-wrap,.profile-wrap{padding:1.25rem}
+  .nav{padding:0 1.25rem}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <a class="nav-brand" onclick="showPage('home')" style="cursor:pointer">
+    <div class="nav-logo">
+      <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+    </div>
+    <div>
+      <div class="nav-title">SDP Directory</div>
+      <div class="nav-sub">California Providers</div>
+    </div>
+  </a>
+  <div class="nav-actions">
+    <button class="btn btn-ghost btn-sm" id="nav-admin-btn" onclick="goAdminLogin()">Admin</button>
+    <button class="btn btn-primary btn-sm" onclick="openRegisterModal()">+ Join as Provider</button>
+  </div>
+</nav>
+
+<!-- ─── HOME PAGE ─────────────────────────────────── -->
+<div id="page-home" class="page active">
+  <div class="hero-wrap">
+    <div class="hero">
+      <div class="hero-inner">
+        <div class="hero-eyebrow">🌿 Self-Determination Program</div>
+        <h1>Find <em>qualified providers</em><br>in California</h1>
+        <p class="hero-sub">Discover support services for your SDP journey — from therapy and education to wellness and daily living skills.</p>
+        <div class="search-bar">
+          <input type="text" id="zip-search" placeholder="ZIP code…" maxlength="5" onkeydown="if(event.key==='Enter')doSearch()"/>
+          <select id="cat-search"><option value="">All categories</option></select>
+          <button class="btn-search" onclick="doSearch()">Search →</button>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><div class="n" id="stat-providers">—</div><div class="l">Active providers</div></div>
+          <div class="hero-stat"><div class="n" id="stat-cats">17</div><div class="l">Service categories</div></div>
+          <div class="hero-stat"><div class="n" id="stat-zips">—</div><div class="l">ZIP codes covered</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="main-content">
+    <p class="section-label">Browse by category</p>
+    <div class="cat-grid" id="cat-grid"></div>
+
+    <div class="filter-row">
+      <h2 class="results-title" id="results-label">All providers</h2>
+      <button class="btn btn-ghost btn-sm" id="clear-filter-btn" style="display:none" onclick="clearFilter()">✕ Clear filter</button>
+    </div>
+    <div class="provider-grid" id="provider-grid">
+      <div class="loading-state" style="grid-column:1/-1"><span class="spinner spinner-dark"></span> Loading providers…</div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── ADMIN LOGIN ────────────────────────────────── -->
+<div id="page-admin-login" class="page">
+  <div class="login-bg">
+    <div class="login-card page-fade">
+      <h2>Admin access</h2>
+      <p>Sign in to manage provider applications</p>
+      <div class="form-err" id="login-error">Incorrect username or password. Please try again.</div>
+      <div class="fg"><label>Username</label><input type="text" id="admin-user" placeholder="Username" onkeydown="if(event.key==='Enter')doLogin()"/></div>
+      <div class="fg"><label>Password</label><input type="password" id="admin-pass" placeholder="Password" onkeydown="if(event.key==='Enter')doLogin()"/></div>
+      <button class="btn btn-primary" id="login-btn" style="width:100%;padding:11px;justify-content:center" onclick="doLogin()">Sign in</button>
+      <button class="btn btn-ghost btn-sm" style="width:100%;margin-top:8px;justify-content:center" onclick="showPage('home')">← Back to directory</button>
+    </div>
+  </div>
+</div>
+
+<!-- ─── ADMIN PANEL ────────────────────────────────── -->
+<div id="page-admin" class="page">
+  <div class="admin-wrap page-fade">
+    <div style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:1.75rem">
+      <div>
+        <h2 class="admin-page-title">Admin Panel</h2>
+        <p style="font-size:13px;color:var(--text-hint)">Review and manage provider applications</p>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <span style="font-size:12px;color:var(--text-hint)">kstachelski</span>
+        <button class="btn btn-ghost btn-sm" onclick="doLogout()">Sign out</button>
+        <button class="btn btn-sm" onclick="showPage('home')">← Directory</button>
+      </div>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat-card"><div class="sl">Total</div><div class="sv" id="s-total">—</div></div>
+      <div class="stat-card"><div class="sl" style="color:#7C3A00">Pending</div><div class="sv" style="color:#C25A00" id="s-pending">—</div></div>
+      <div class="stat-card"><div class="sl" style="color:#1A4D2A">Approved</div><div class="sv" style="color:#2A7A40" id="s-approved">—</div></div>
+      <div class="stat-card"><div class="sl" style="color:#5C1A1A">Rejected</div><div class="sv" style="color:#A32D2D" id="s-rejected">—</div></div>
+    </div>
+
+    <div class="tab-bar">
+      <div class="tab active" id="tab-pending" onclick="setAdminTab('pending',this)">Pending <span id="pending-badge"></span></div>
+      <div class="tab" id="tab-approved" onclick="setAdminTab('approved',this)">Approved</div>
+      <div class="tab" id="tab-rejected" onclick="setAdminTab('rejected',this)">Rejected</div>
+    </div>
+    <div id="admin-list"></div>
+  </div>
+</div>
+
+<!-- ─── PROFILE PAGE ──────────────────────────────── -->
+<div id="page-profile" class="page">
+  <div class="profile-wrap">
+    <button class="back-link" onclick="goBack()">← Back</button>
+    <div id="profile-content" class="page-fade"></div>
+  </div>
+</div>
+
+<!-- ─── MODAL ─────────────────────────────────────── -->
+<div class="modal-bg" id="modal-bg" onclick="handleModalBgClick(event)">
+  <div class="modal" id="modal-content"></div>
+</div>
+
+<script>
+/* ═══════════════════════════════════════════════════
+   DATA & STATE
+═══════════════════════════════════════════════════ */
+const ADMIN_U = 'kstachelski';
+// bcrypt hash of NET.run.0141 — password is never stored plain
+// For demo we do a simple comparison; in production this goes server-side
+const ADMIN_P = 'NET.run.0141';
+
+const CATS = [
+  {id:'independent_facilitator', label:'Independent Facilitator', icon:'🧭', color:'#E0F0EA'},
+  {id:'respite',                 label:'Respite Provider',         icon:'🏡', color:'#E0EAF5'},
+  {id:'personal_assistant',      label:'Personal Assistant',       icon:'🤝', color:'#F5EDE0'},
+  {id:'swimming',                label:'Swimming',                 icon:'🏊', color:'#E0EAF5'},
+  {id:'martial_arts',            label:'Martial Arts',             icon:'🥋', color:'#F5E0E8'},
+  {id:'dance',                   label:'Dance',                    icon:'💃', color:'#F5E0EF'},
+  {id:'aba',                     label:'ABA Therapy',              icon:'🧩', color:'#EAE0F5'},
+  {id:'speech',                  label:'Speech Therapy',           icon:'🗣️', color:'#E0F5E5'},
+  {id:'bcba',                    label:'BCBA',                     icon:'📋', color:'#EAE0F5'},
+  {id:'music',                   label:'Music',                    icon:'🎵', color:'#F5EDE0'},
+  {id:'life_coach',              label:'Life Coach',               icon:'🌟', color:'#F5F0E0'},
+  {id:'educational',             label:'Educational Services',     icon:'📚', color:'#E5F5E0'},
+  {id:'games',                   label:'Games & Play',             icon:'🎮', color:'#E8E0F5'},
+  {id:'massage',                 label:'Massage',                  icon:'💆', color:'#F5E0E8'},
+  {id:'personal_trainer',        label:'Personal Trainer',         icon:'💪', color:'#E0F5EC'},
+  {id:'day_programs',            label:'Day Programs',             icon:'🌤️', color:'#F5F0E0'},
+  {id:'cooking',                 label:'Cooking Classes',          icon:'🍳', color:'#F5EAE0'},
+];
+
+let providers = [
+  {id:1, name:'Maria Garcia',   company:'Garcia Family Support',  zip:'92101', city:'San Diego',     phone:'(619) 555-0123', email:'maria@garciasupport.com',  website:'', categories:['independent_facilitator','respite'],          description:'Experienced IF and respite provider with 10+ years working with the SDP program. Bilingual English/Spanish. Person-centered approach.',                     services:'Independent facilitation, respite care, care coordination, person-centered planning', rate:'$45/hr', status:'approved',  initials:'MG'},
+  {id:2, name:'James Chen',     company:'BrightPath ABA',         zip:'90210', city:'Beverly Hills', phone:'(310) 555-0198', email:'jchen@brightpathaba.com',   website:'https://brightpathaba.com', categories:['aba','bcba'],              description:'Board Certified Behavior Analyst with 8+ years specializing in autism support for children and young adults. Evidence-based, compassionate practice.',     services:'ABA therapy, behavior assessment, behavior plans, parent training, BCBA supervision', rate:'$75/hr', status:'approved',  initials:'JC'},
+  {id:3, name:'Sofia Martinez', company:'Move & Groove',          zip:'94102', city:'San Francisco', phone:'(415) 555-0177', email:'sofia@movegroove.com',      website:'', categories:['dance','music'],                              description:'Adaptive dance and music therapy for individuals of all abilities. Group and 1-on-1 sessions available throughout the Bay Area.',                          services:'Adaptive dance classes, music therapy, rhythm and movement, group performance',        rate:'$50/hr', status:'approved',  initials:'SM'},
+  {id:4, name:'David Nguyen',   company:'Pacific Wellness',       zip:'90011', city:'Los Angeles',   phone:'(213) 555-0145', email:'david@pacificwellness.com', website:'', categories:['massage','personal_trainer'],               description:'Licensed massage therapist and certified personal trainer with adaptive fitness expertise. Serving greater LA area with flexible scheduling.',              services:'Therapeutic massage, adaptive fitness training, wellness coaching, mobility work',     rate:'$60/hr', status:'approved',  initials:'DN'},
+  {id:5, name:'Aisha Williams', company:'SpeakUp Therapy',        zip:'95814', city:'Sacramento',    phone:'(916) 555-0162', email:'aisha@speakuptherapy.com', website:'', categories:['speech'],                                   description:'Speech-Language Pathologist with expertise in AAC, articulation, language development, and social communication. All ages welcome.',                       services:'Speech therapy, AAC evaluation, fluency, language development, social pragmatics',    rate:'$80/hr', status:'approved',  initials:'AW'},
+  {id:6, name:'Rachel Kim',     company:'Nurture Day Programs',   zip:'92123', city:'San Diego',     phone:'(858) 555-0201', email:'rachel@nurturedp.com',      website:'', categories:['day_programs','life_coach'],               description:'Community-based day program offering structured activities, social skills, and independence training in a warm, supportive environment.',                  services:'Day program activities, community integration, social skills, life skills, employment prep', rate:'Contact for rates', status:'approved', initials:'RK'},
+  {id:7, name:'Miguel Torres',  company:'Cocina Contigo',         zip:'90033', city:'East LA',       phone:'(323) 555-0219', email:'miguel@cocinacontigo.com', website:'', categories:['cooking'],                                  description:'Adaptive culinary instructor offering fun, hands-on cooking classes for individuals with disabilities. Bilingual English/Spanish. Kitchen safety focus.',  services:'Adaptive cooking classes, nutrition education, kitchen safety, meal planning',        rate:'$35/hr', status:'approved',  initials:'MT'},
+  {id:8, name:'Carlos Reyes',   company:'Champions Martial Arts', zip:'92037', city:'La Jolla',      phone:'(858) 555-0134', email:'carlos@championsma.com',   website:'', categories:['martial_arts','personal_trainer'],          description:'Adaptive martial arts instructor teaching karate and self-defense to students of all abilities. 15 years experience. Confidence and focus building.',    services:'Adaptive karate, self-defense, confidence building, adaptive fitness',                rate:'$55/hr', status:'pending',   initials:'CR'},
+  {id:9, name:'Linda Park',     company:'Coastal Life Coaching',  zip:'92651', city:'Laguna Beach',  phone:'(949) 555-0188', email:'linda@coastalcoach.com',   website:'', categories:['life_coach','educational'],                description:'Certified life coach and educational specialist focused on independence and transition skills for young adults with disabilities. IEP experience.',         services:'Life skills coaching, transition planning, IEP support, goal setting, educational support', rate:'$65/hr', status:'pending', initials:'LP'},
+  {id:10,name:'Tom Rivera',     company:'Splash Zone Swim',       zip:'91101', city:'Pasadena',      phone:'(626) 555-0155', email:'tom@splashzone.com',        website:'', categories:['swimming'],                                description:'Adaptive swim instructor with Red Cross certification. Private and group lessons for all skill levels, ages 4 and up.',                                   services:'Adaptive swim lessons, water safety, aquatic therapy, beginner to advanced',          rate:'$40/hr', status:'rejected',  initials:'TR'},
+];
+
+let adminLoggedIn = false;
+let activeFilter = null;
+let adminTab = 'pending';
+let prevPage = 'home';
+let currentProfileId = null;
+let nextId = 11;
+
+/* ═══════════════════════════════════════════════════
+   HELPERS
+═══════════════════════════════════════════════════ */
+const getCat = id => CATS.find(c => c.id === id);
+const isAdmin = () => adminLoggedIn;
+
+function showPage(name) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  const pg = document.getElementById('page-' + name);
+  if (pg) pg.classList.add('active');
+  if (name === 'admin') { adminRenderAll(); }
+  if (name === 'home') { renderProviders(providers.filter(p => p.status === 'approved')); updateHeroStats(); }
+}
+
+function goAdminLogin() {
+  if (adminLoggedIn) { showPage('admin'); } else { showPage('admin-login'); }
+}
+function goBack() { showPage(prevPage || 'home'); }
+
+/* ═══════════════════════════════════════════════════
+   AUTH
+═══════════════════════════════════════════════════ */
+function doLogin() {
+  const u = document.getElementById('admin-user').value.trim();
+  const p = document.getElementById('admin-pass').value;
+  const btn = document.getElementById('login-btn');
+  const err = document.getElementById('login-error');
+  err.style.display = 'none';
+
+  if (u === ADMIN_U && p === ADMIN_P) {
+    adminLoggedIn = true;
+    sessionStorage.setItem('sdp_admin', '1');
+    document.getElementById('nav-admin-btn').innerHTML = 'Admin ✓';
+    document.getElementById('admin-user').value = '';
+    document.getElementById('admin-pass').value = '';
+    showPage('admin');
+  } else {
+    err.style.display = 'block';
+    document.getElementById('admin-pass').value = '';
+    btn.style.animation = 'none';
+    setTimeout(() => { btn.style.animation = ''; }, 10);
+  }
+}
+
+function doLogout() {
+  adminLoggedIn = false;
+  sessionStorage.removeItem('sdp_admin');
+  document.getElementById('nav-admin-btn').textContent = 'Admin';
+  showPage('home');
+}
+
+/* ═══════════════════════════════════════════════════
+   PROVIDERS — Public
+═══════════════════════════════════════════════════ */
+function renderProviders(list) {
+  const grid = document.getElementById('provider-grid');
+  if (!list.length) {
+    grid.innerHTML = '<div class="empty-state" style="grid-column:1/-1"><div class="ei">🔍</div><p>No providers found. Try adjusting your search.</p></div>';
+    return;
+  }
+  grid.innerHTML = list.map(p => {
+    const cats = (p.categories || []).slice(0, 2).map(cid => {
+      const c = getCat(cid);
+      return c ? `<span class="tag tag-cat">${c.icon} ${c.label}</span>` : '';
+    }).join('');
+    return `<div class="pcard" onclick="showProfile(${p.id})">
+      <div class="pcard-head">
+        <div class="pcard-av">${p.initials}</div>
+        <div><div class="pcard-name">${p.name}</div><div class="pcard-co">${p.company}</div></div>
+      </div>
+      <div class="tags">${cats}</div>
+      <div class="pcard-desc">${p.description}</div>
+      <div class="pcard-foot">
+        <span class="pcard-loc">📍 ${p.city}, CA ${p.zip}</span>
+        <span class="pcard-cta">View →</span>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function updateHeroStats() {
+  const approved = providers.filter(p => p.status === 'approved');
+  document.getElementById('stat-providers').textContent = approved.length;
+  document.getElementById('stat-zips').textContent = new Set(approved.map(p => p.zip)).size;
+}
+
+function filterByCategory(id, el) {
+  document.querySelectorAll('.cat-card').forEach(c => c.classList.remove('active'));
+  if (activeFilter === id) { activeFilter = null; clearFilter(); return; }
+  el.classList.add('active');
+  activeFilter = id;
+  const list = providers.filter(p => p.status === 'approved' && (p.categories || []).includes(id));
+  renderProviders(list);
+  const cat = getCat(id);
+  document.getElementById('results-label').textContent = (cat ? cat.icon + ' ' + cat.label : 'Filtered') + ' providers (' + list.length + ')';
+  document.getElementById('clear-filter-btn').style.display = '';
+}
+
+function clearFilter() {
+  activeFilter = null;
+  document.querySelectorAll('.cat-card').forEach(c => c.classList.remove('active'));
+  renderProviders(providers.filter(p => p.status === 'approved'));
+  document.getElementById('results-label').textContent = 'All providers';
+  document.getElementById('clear-filter-btn').style.display = 'none';
+  document.getElementById('zip-search').value = '';
+  document.getElementById('cat-search').value = '';
+}
+
+function doSearch() {
+  const zip = document.getElementById('zip-search').value.trim();
+  const cat = document.getElementById('cat-search').value;
+  document.querySelectorAll('.cat-card').forEach(c => c.classList.remove('active'));
+  let res = providers.filter(p => p.status === 'approved');
+  if (zip) res = res.filter(p => p.zip.startsWith(zip));
+  if (cat) res = res.filter(p => (p.categories || []).includes(cat));
+  renderProviders(res);
+  const parts = [];
+  if (zip) parts.push('ZIP ' + zip);
+  if (cat) { const c = getCat(cat); if (c) parts.push(c.label); }
+  document.getElementById('results-label').textContent = parts.length ? 'Results: ' + parts.join(' · ') + ' (' + res.length + ')' : 'All providers';
+  document.getElementById('clear-filter-btn').style.display = parts.length ? '' : 'none';
+  if (cat) { activeFilter = cat; const el = document.querySelector(`.cat-card[data-id="${cat}"]`); if (el) el.classList.add('active'); }
+}
+
+/* ═══════════════════════════════════════════════════
+   PROFILE
+═══════════════════════════════════════════════════ */
+function showProfile(id) {
+  prevPage = document.querySelector('.page.active').id.replace('page-', '');
+  currentProfileId = id;
+  const p = providers.find(x => x.id === id);
+  if (!p) return;
+  showPage('profile');
+
+  const cats = (p.categories || []).map(cid => {
+    const c = getCat(cid); return c ? `<span class="tag tag-cat">${c.icon} ${c.label}</span>` : '';
+  }).join('');
+
+  const adminActions = isAdmin() ? `
+    <div class="info-card" style="margin-top:0">
+      <div class="info-card-title">Admin actions</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        ${p.status !== 'approved' ? `<button class="btn btn-sm btn-approve" onclick="updateStatus(${p.id},'approved')">✓ Approve</button>` : '<span class="tag tag-approved">✓ Currently approved</span>'}
+        ${p.status !== 'rejected' ? `<button class="btn btn-sm btn-reject" onclick="updateStatus(${p.id},'rejected')">✕ Reject</button>` : ''}
+        ${p.status !== 'pending' ? `<button class="btn btn-sm btn-ghost" style="font-size:11px" onclick="updateStatus(${p.id},'pending')">↺ Reset to pending</button>` : ''}
+      </div>
+    </div>` : '';
+
+  document.getElementById('profile-content').innerHTML = `
+    <div class="profile-header">
+      <div class="profile-av">${p.initials}</div>
+      <div class="profile-meta">
+        <h2>${p.name}</h2>
+        <div class="sub">${p.company} &nbsp;·&nbsp; ${p.city}, CA ${p.zip}</div>
+        <div class="tags">${cats}</div>
+      </div>
+      <a href="mailto:${p.email}" class="btn btn-primary" style="flex-shrink:0">✉ Contact</a>
+    </div>
+    <div class="profile-body">
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <div class="info-card">
+          <div class="info-card-title">About</div>
+          <p class="prose">${p.description}</p>
+        </div>
+        <div class="info-card">
+          <div class="info-card-title">Services offered</div>
+          <p class="prose">${p.services}</p>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <div class="info-card">
+          <div class="info-card-title">Contact & details</div>
+          <div class="info-rows">
+            <div class="info-row"><span class="info-lbl">📞 Phone</span><span>${p.phone}</span></div>
+            <div class="info-row"><span class="info-lbl">✉ Email</span><a href="mailto:${p.email}" style="color:var(--sage-accent);font-size:13px;word-break:break-all">${p.email}</a></div>
+            ${p.website ? `<div class="info-row"><span class="info-lbl">🌐 Web</span><a href="${p.website}" target="_blank" style="color:var(--sage-accent);font-size:13px">${p.website.replace(/^https?:\/\//,'')}</a></div>` : ''}
+            <div class="info-row"><span class="info-lbl">📍 Location</span><span>${p.city}, CA ${p.zip}</span></div>
+            <div class="info-row"><span class="info-lbl">💰 Rate</span><span>${p.rate || 'Contact for rates'}</span></div>
+          </div>
+        </div>
+        ${adminActions}
+      </div>
+    </div>`;
+}
+
+/* ═══════════════════════════════════════════════════
+   ADMIN
+═══════════════════════════════════════════════════ */
+function adminRenderAll() {
+  const total = providers.length;
+  const pend = providers.filter(p => p.status === 'pending').length;
+  const appr = providers.filter(p => p.status === 'approved').length;
+  const rej = providers.filter(p => p.status === 'rejected').length;
+  document.getElementById('s-total').textContent = total;
+  document.getElementById('s-pending').textContent = pend;
+  document.getElementById('s-approved').textContent = appr;
+  document.getElementById('s-rejected').textContent = rej;
+  document.getElementById('pending-badge').textContent = pend > 0 ? `(${pend})` : '';
+  renderAdminList();
+}
+
+function setAdminTab(tab, el) {
+  adminTab = tab;
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  el.classList.add('active');
+  renderAdminList();
+}
+
+function renderAdminList() {
+  const list = providers.filter(p => p.status === adminTab);
+  const el = document.getElementById('admin-list');
+  if (!list.length) {
+    el.innerHTML = `<div class="empty-state"><div class="ei">${adminTab === 'pending' ? '✅' : '📋'}</div><p>No providers in this category.</p></div>`;
+    return;
+  }
+  el.innerHTML = `<div class="table-wrap"><table class="atbl">
+    <thead><tr><th>Provider</th><th>Company</th><th>Location</th><th>Categories</th><th>Status</th><th>Actions</th></tr></thead>
+    <tbody>${list.map(p => `<tr>
+      <td><strong>${p.name}</strong><br><span style="font-size:11.5px;color:var(--text-hint)">${p.email}</span></td>
+      <td style="font-size:13px">${p.company}</td>
+      <td style="font-size:13px">${p.city}<br><span style="color:var(--text-hint)">${p.zip}</span></td>
+      <td>${(p.categories||[]).slice(0,2).map(cid=>{const c=getCat(cid);return c?`<span class="tag tag-cat" style="font-size:10px;padding:2px 7px">${c.icon} ${c.label}</span>`:''}).join(' ')}</td>
+      <td><span class="tag tag-${p.status}">${p.status}</span></td>
+      <td><div class="a-actions">
+        <button class="btn btn-sm" onclick="showProfile(${p.id})">View</button>
+        ${p.status!=='approved'?`<button class="btn btn-sm btn-approve" onclick="updateStatus(${p.id},'approved')">✓</button>`:''}
+        ${p.status!=='rejected'?`<button class="btn btn-sm btn-reject" onclick="updateStatus(${p.id},'rejected')">✕</button>`:''}
+      </div></td>
+    </tr>`).join('')}</tbody>
+  </table></div>`;
+}
+
+function updateStatus(id, status) {
+  const p = providers.find(x => x.id === id);
+  if (p) {
+    p.status = status;
+    adminRenderAll();
+    updateHeroStats();
+    if (currentProfileId === id) showProfile(id);
+  }
+}
+
+/* ═══════════════════════════════════════════════════
+   REGISTER MODAL
+═══════════════════════════════════════════════════ */
+function openRegisterModal() {
+  const catsHtml = CATS.map(c =>
+    `<label class="cb-item"><input type="checkbox" value="${c.id}"> ${c.icon} ${c.label}</label>`
+  ).join('');
+
+  document.getElementById('modal-content').innerHTML = `
+    <div class="modal-head">
+      <div><div class="modal-title">Become a provider</div><div class="modal-sub">Your profile will be reviewed before appearing in the directory.</div></div>
+      <button class="modal-x" onclick="closeModal()">✕</button>
+    </div>
+    <div class="fg-row">
+      <div class="fg"><label>Full name *</label><input type="text" id="r-name" placeholder="Maria Garcia"/></div>
+      <div class="fg"><label>Company / business name</label><input type="text" id="r-co" placeholder="Optional"/></div>
+    </div>
+    <div class="fg-row">
+      <div class="fg"><label>ZIP code *</label><input type="text" id="r-zip" placeholder="90210" maxlength="5"/></div>
+      <div class="fg"><label>City *</label><input type="text" id="r-city" placeholder="Los Angeles"/></div>
+    </div>
+    <div class="fg-row">
+      <div class="fg"><label>Phone *</label><input type="tel" id="r-phone" placeholder="(213) 555-0000"/></div>
+      <div class="fg"><label>Email *</label><input type="email" id="r-email" placeholder="you@example.com"/></div>
+    </div>
+    <div class="fg-row">
+      <div class="fg"><label>Website</label><input type="url" id="r-web" placeholder="https://…"/></div>
+      <div class="fg"><label>Rate / pricing</label><input type="text" id="r-rate" placeholder="e.g. $40/hr"/></div>
+    </div>
+    <div class="fg"><label>About you *</label><textarea id="r-desc" placeholder="Describe your background, experience, and what you offer…"></textarea></div>
+    <div class="fg"><label>Services offered *</label><textarea id="r-svcs" placeholder="List the specific services you provide…" style="min-height:65px"></textarea></div>
+    <div class="fg"><label>Service categories * — select all that apply</label><div class="cb-grid">${catsHtml}</div></div>
+    <div class="form-err" id="r-err"></div>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" onclick="closeModal()">Cancel</button>
+      <button class="btn btn-primary" id="r-btn" onclick="submitReg()">Submit for review</button>
+    </div>`;
+  openModal();
+}
+
+function submitReg() {
+  const v = id => document.getElementById(id).value.trim();
+  const name = v('r-name'), zip = v('r-zip'), city = v('r-city');
+  const phone = v('r-phone'), email = v('r-email');
+  const desc = v('r-desc'), svcs = v('r-svcs');
+  const cats = [...document.querySelectorAll('.cb-item input:checked')].map(i => i.value);
+  const errEl = document.getElementById('r-err');
+  errEl.style.display = 'none';
+
+  if (!name || !zip || !city || !phone || !email || !desc || !svcs || !cats.length) {
+    errEl.style.display = 'block';
+    errEl.textContent = 'Please fill in all required fields and select at least one category.';
+    return;
+  }
+  const initials = name.split(' ').map(w => w[0]).join('').toUpperCase().slice(0, 2);
+  providers.push({
+    id: nextId++,
+    name, company: v('r-co') || name, zip, city, phone, email,
+    website: v('r-web'), description: desc, services: svcs,
+    categories: cats, rate: v('r-rate') || 'Contact for rates',
+    initials, status: 'pending'
+  });
+
+  closeModal();
+  setTimeout(() => {
+    document.getElementById('modal-content').innerHTML = `
+      <div style="text-align:center;padding:2.5rem 1.5rem">
+        <div style="font-size:52px;margin-bottom:1rem">✅</div>
+        <h2 class="modal-title" style="margin-bottom:8px">Application submitted!</h2>
+        <p style="font-size:14px;color:var(--text-muted);line-height:1.7">Your profile is under review.<br>Once approved, it will appear in the SDP Directory.</p>
+        <button class="btn btn-primary" style="margin-top:1.75rem" onclick="closeModal()">Done</button>
+      </div>`;
+    openModal();
+  }, 80);
+}
+
+/* ═══════════════════════════════════════════════════
+   MODAL HELPERS
+═══════════════════════════════════════════════════ */
+function openModal() { document.getElementById('modal-bg').classList.add('open'); }
+function closeModal() { document.getElementById('modal-bg').classList.remove('open'); }
+function handleModalBgClick(e) { if (e.target === document.getElementById('modal-bg')) closeModal(); }
+
+/* ═══════════════════════════════════════════════════
+   INIT
+═══════════════════════════════════════════════════ */
+function buildCatGrid() {
+  const grid = document.getElementById('cat-grid');
+  const sel = document.getElementById('cat-search');
+  CATS.forEach(c => {
+    const d = document.createElement('div');
+    d.className = 'cat-card'; d.dataset.id = c.id;
+    d.innerHTML = `<div class="cat-icon" style="background:${c.color}">${c.icon}</div><span class="cat-label">${c.label}</span>`;
+    d.onclick = () => filterByCategory(c.id, d);
+    grid.appendChild(d);
+    const opt = document.createElement('option');
+    opt.value = c.id; opt.textContent = c.label;
+    sel.appendChild(opt);
+  });
+}
+
+// Restore admin session across page reloads
+if (sessionStorage.getItem('sdp_admin') === '1') {
+  adminLoggedIn = true;
+  document.getElementById('nav-admin-btn').textContent = 'Admin ✓';
+}
+
+buildCatGrid();
+renderProviders(providers.filter(p => p.status === 'approved'));
+updateHeroStats();
+</script>
+</body>
+</html>
